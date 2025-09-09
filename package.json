@@ -1,0 +1,32 @@
+{
+  "name": "network-utility-mcp-server",
+  "version": "1.0.0",
+  "description": "A minimal MCP server over stdio exposing telnet-like port checks and nslookup-like DNS queries.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node ./dist/mcpServer.js",
+    "dev": "tsx watch ./src/mcpServer.ts",
+    "demo": "tsx ./src/cli/demoClient.ts"
+  },
+  "bin": {
+    "network-utility-mcp": "./dist/mcpServer.js"
+  },
+  "keywords": [
+    "MCP",
+    "stdio",
+    "JSON-RPC",
+    "dns",
+    "telnet",
+    "nslookup",
+    "utilities"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "tsx": "^4.7.0",
+    "@types/node": "^20.11.30"
+  }
+}

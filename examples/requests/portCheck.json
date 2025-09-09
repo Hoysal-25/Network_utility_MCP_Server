@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "net.checkPort",
+  "params": {
+    "host": "example.com",
+    "port": 80,
+    "timeoutMs": 1500
+  }
+}

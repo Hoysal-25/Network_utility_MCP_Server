@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "method": "dns.lookup",
+  "params": {
+    "host": "example.com",
+    "type": "ANY"
+  }
+}
